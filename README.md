@@ -21,7 +21,7 @@ I am a passionate Frontend developer focused on building responsive and scalable
 
 ## 📫 Connect with Me
 - LinkedIn: www.linkedin.com/in/rakshitha-omkar
-- GitHub: github.com/RakshithaOmkar 
+- GitHub: https://github.com/RakshithaOmkar 
 
 ---
 
