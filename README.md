@@ -1,4 +1,4 @@
-# Hi there 👋 Aspiring Frontend Developer
+# Hi there 👋 Aspiring Software Developer
 
 ## 💻 About Me
 I am a passionate Frontend developer focused on building responsive and scalable web applications using the MERN stack. I enjoy turning ideas into real-world projects and continuously improving my problem-solving skills.
